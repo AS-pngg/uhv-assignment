@@ -4,58 +4,68 @@ import { motion, AnimatePresence } from "framer-motion";
 const concepts = [
   {
     title: "Freedom",
-    subtitle: "Love without possession",
+    subtitle: "To love without owning",
     description:
-      "Modern love asks whether we can deeply care for another person without turning that relationship into ownership.",
-    storyTitle: "The Choice to Stay",
+      "Love brings us close to another person, but closeness does not erase their freedom. Modern thought asks whether genuine love can exist without control, possession or dependence.",
+    storyTitle: "The Person We Cannot Possess",
     story:
-      "Two people may love each other deeply and still remain two separate individuals. Their relationship becomes meaningful not because either person is trapped within it, but because both continue choosing it.",
+      "Two people love one another deeply. Over time, however, one begins to confuse love with certainty. They want to know where the other person is, what they are thinking and who they are speaking to. Gradually, care becomes control. The relationship still contains affection, but freedom has begun to disappear.",
+    reflection:
+      "The difficult question is not whether we should care deeply. It is whether we can care without turning another person's freedom into something we need to manage.",
     teaching:
-      "Love becomes deeper when staying is a choice rather than an obligation.",
+      "Love does not mean possessing another person. It means caring for someone while allowing them to remain fully themselves.",
   },
   {
     title: "Identity",
-    subtitle: "Love without losing the self",
+    subtitle: "To remain yourself while becoming together",
     description:
-      "A relationship can shape who we become, but modern thought questions whether love should require us to disappear into another person.",
-    storyTitle: "Two Complete Selves",
+      "A relationship inevitably changes us. Yet love becomes fragile when one person is expected to abandon their identity in order to preserve the relationship.",
+    storyTitle: "Two Lives, One Journey",
     story:
-      "Imagine two people who meet while still discovering who they are. They influence one another, share memories and build a life together, yet neither gives up the parts of themselves that existed before the relationship.",
+      "Two people meet at different stages of their lives. They have different ambitions, friendships, interests and ways of seeing the world. As their relationship grows, they influence one another. One discovers a new passion through the other; the other becomes more confident because of their support. They change, but neither disappears.",
+    reflection:
+      "A relationship is not a place where two identities must become identical. It can be a space where two people become more fully themselves.",
     teaching:
-      "A healthy love does not erase identity. It gives two identities space to grow together.",
+      "Love should not require the loss of identity. It should create the freedom for two people to grow without demanding that either become the other.",
   },
   {
     title: "Vulnerability",
-    subtitle: "The courage to be known",
+    subtitle: "The courage to be truly seen",
     description:
-      "To love is also to become visible — to allow another person to see uncertainty, fear, weakness and hope.",
-    storyTitle: "The Open Door",
+      "Love asks something that independence often tries to avoid: the willingness to become vulnerable, to reveal what we normally protect from the world.",
+    storyTitle: "What We Hide",
     story:
-      "Someone who has spent years protecting themselves finally tells another person what they are afraid of. Nothing dramatic happens. There is simply silence, listening and acceptance.",
+      "Someone has become skilled at appearing confident. They rarely admit fear, disappointment or uncertainty. Then, in a moment of trust, they tell someone close to them what they have been carrying alone. There is no perfect answer and no dramatic solution. The other person simply stays, listens and does not turn away.",
+    reflection:
+      "Being understood does not require another person to solve everything. Sometimes the deepest form of care is simply refusing to make someone feel alone in what they carry.",
     teaching:
-      "Intimacy begins when we stop performing and allow ourselves to be genuinely seen.",
+      "Intimacy begins where performance ends. To love is, in part, to allow ourselves to be known without knowing exactly how we will be received.",
   },
   {
-    title: "Connection",
-    subtitle: "Being present with another",
+    title: "Presence",
+    subtitle: "To truly encounter another",
     description:
-      "Modern relationships exist in a world of constant communication, yet connection is not measured by the number of messages we exchange.",
-    storyTitle: "The Quiet Conversation",
+      "Modern life makes communication easier than ever, yet constant communication does not necessarily create connection. Love requires attention, not merely access.",
+    storyTitle: "The Conversation Without a Screen",
     story:
-      "Two people sit together without their phones, without distractions and without trying to impress one another. They talk about ordinary things — their day, their fears, their dreams. Nothing extraordinary happens, yet they leave feeling understood.",
+      "Two people sit together after a difficult day. Their phones are within reach, notifications continue arriving and there are countless things they could be doing. Instead, they remain with one another. One speaks slowly. The other listens without immediately trying to solve the problem. For a while, nothing needs to be fixed.",
+    reflection:
+      "Presence is more than physical proximity. It is the decision to give another person our attention without constantly preparing to move somewhere else.",
     teaching:
-      "Connection is not constant communication. It is the feeling of being genuinely present with another person.",
+      "Connection is created when another person feels that, for this moment, they are not competing with the rest of the world for our attention.",
   },
   {
     title: "Choice",
-    subtitle: "Love as an ongoing decision",
+    subtitle: "Love as something we continue to practice",
     description:
-      "Modern philosophy often treats relationships not as fixed destinies but as choices repeatedly made through time.",
+      "Modern philosophy often treats relationships as choices rather than predetermined destinies. Feelings may begin a relationship, but everyday actions give it continuity.",
     storyTitle: "Choosing Again",
     story:
-      "Years after the excitement of their first meeting has faded, two people discover that love has changed. It is quieter now. They know each other's imperfections. Yet every morning they still choose patience, honesty and care.",
+      "Years pass. The excitement that once made everything feel new has become quieter. The two people now know one another's habits, weaknesses and contradictions. There are days when affection feels effortless and days when it requires patience. Yet they continue choosing honesty over silence, understanding over assumption and care over indifference.",
+    reflection:
+      "Love cannot be reduced to a single decision made at the beginning of a relationship. It appears repeatedly in small decisions: how we speak, how we listen, how we respond when things become difficult.",
     teaching:
-      "Love is not only something we feel. It is also something we repeatedly choose to practice.",
+      "Love is not only something that happens to us. It is also something we repeatedly choose to practice.",
   },
 ];
 
@@ -150,7 +160,7 @@ function ModernLovePage() {
               text-[#8B6414]
             "
           >
-            Freedom · Choice · Identity · Connection
+            Freedom · Identity · Vulnerability · Presence · Choice
           </p>
 
           <p
@@ -164,12 +174,12 @@ function ModernLovePage() {
               text-[#263750]
             "
           >
-            What happens to love when tradition no longer decides
-            whom we should love, how we should live, or what a
-            relationship should look like?
+            Love is often described as something we feel.
+            Modern philosophy asks a more difficult question:
+            what does it mean to live with another person while
+            respecting their freedom, identity and humanity?
           </p>
         </motion.header>
-
 
         {/* ================================================= */}
         {/* OPENING SECTION */}
@@ -195,7 +205,6 @@ function ModernLovePage() {
               }}
               className="relative"
             >
-
               <div className="overflow-hidden">
 
                 <img
@@ -221,9 +230,7 @@ function ModernLovePage() {
                   border-[#F8F5ED]/70
                 "
               />
-
             </motion.div>
-
 
             {/* TEXT */}
 
@@ -263,11 +270,11 @@ function ModernLovePage() {
                   md:text-4xl
                 "
               >
-                If love is a choice,
+                If love brings
                 <br />
-                what does it mean
+                two people close,
                 <br />
-                to choose another?
+                what must remain free?
               </h2>
 
               <p
@@ -279,10 +286,11 @@ function ModernLovePage() {
                   text-[#263750]
                 "
               >
-                Modern philosophy often moves away from the idea
-                that love is simply destiny, duty or possession.
-                Instead, relationships raise questions about
-                freedom, identity and responsibility.
+                Earlier ideas of love were often shaped by
+                family, tradition, duty and social expectations.
+                Modern life changed many of these structures,
+                giving individuals greater freedom to choose
+                whom they love and how they build relationships.
               </p>
 
               <p
@@ -294,10 +302,11 @@ function ModernLovePage() {
                   text-[#263750]
                 "
               >
-                To love another person is also to encounter
-                someone who remains separate from us — someone
-                whose freedom, desires and identity cannot be
-                completely controlled.
+                But freedom creates new questions. If another
+                person is truly free, then we cannot completely
+                possess them, predict them or control what they
+                become. To love another person is therefore also
+                to encounter someone who remains different from us.
               </p>
 
               <div
@@ -308,7 +317,6 @@ function ModernLovePage() {
                   pl-5
                 "
               >
-
                 <p
                   className="
                     font-display
@@ -322,9 +330,8 @@ function ModernLovePage() {
                   <br />
                   the disappearance of two selves,
                   <br />
-                  but their meeting.
+                  but the meeting of two freedoms.
                 </p>
-
               </div>
 
             </motion.div>
@@ -332,7 +339,6 @@ function ModernLovePage() {
           </div>
 
         </section>
-
 
         {/* ================================================= */}
         {/* FREEDOM & RELATIONSHIP */}
@@ -382,9 +388,11 @@ function ModernLovePage() {
                   md:text-4xl
                 "
               >
-                Can love exist
+                Can we love someone
                 <br />
-                without possession?
+                without making them
+                <br />
+                our possession?
               </h2>
 
               <p
@@ -397,8 +405,10 @@ function ModernLovePage() {
                   text-[#263750]
                 "
               >
-                One of the central tensions of modern love is the
-                relationship between intimacy and freedom.
+                Intimacy creates closeness, but closeness can
+                easily become control. We may begin to confuse
+                caring for someone with having a claim over
+                their time, choices, attention or future.
               </p>
 
               <p
@@ -411,13 +421,38 @@ function ModernLovePage() {
                   text-[#263750]
                 "
               >
-                We may deeply care for another person while still
-                recognising that they are not something we own.
-                Their freedom is part of who they are.
+                Respecting another person's freedom does not
+                make love weaker. It recognises something
+                essential: the person we love is a person in
+                their own right, not an extension of ourselves.
               </p>
 
-            </motion.div>
+              <div
+                className="
+                  mt-7
+                  border-l-2
+                  border-[#8B6414]
+                  pl-5
+                "
+              >
+                <p
+                  className="
+                    font-display
+                    text-lg
+                    italic
+                    leading-relaxed
+                    text-[#07152B]
+                  "
+                >
+                  To love someone
+                  <br />
+                  is to care about their good,
+                  <br />
+                  not simply our access to them.
+                </p>
+              </div>
 
+            </motion.div>
 
             {/* VISUAL */}
 
@@ -450,12 +485,33 @@ function ModernLovePage() {
               "
             >
 
-              {/* CENTRAL CIRCLE */}
+              {/* CONNECTING ORBIT */}
 
               <motion.div
                 animate={{
-                  scale: [1, 1.08, 1],
-                  opacity: [0.2, 0.35, 0.2],
+                  rotate: 360,
+                }}
+                transition={{
+                  duration: 24,
+                  repeat: Infinity,
+                  ease: "linear",
+                }}
+                className="
+                  absolute
+                  h-52
+                  w-52
+                  rounded-full
+                  border
+                  border-dashed
+                  border-[#8B6414]/35
+                "
+              />
+
+              {/* CENTER */}
+
+              <motion.div
+                animate={{
+                  scale: [1, 1.06, 1],
                 }}
                 transition={{
                   duration: 5,
@@ -464,8 +520,8 @@ function ModernLovePage() {
                 }}
                 className="
                   absolute
-                  h-36
-                  w-36
+                  h-24
+                  w-24
                   rounded-full
                   border
                   border-[#8B6414]/40
@@ -473,11 +529,11 @@ function ModernLovePage() {
                 "
               />
 
-              {/* LEFT */}
+              {/* SELF */}
 
               <motion.div
                 animate={{
-                  x: [-30, -45, -30],
+                  x: [-35, -48, -35],
                 }}
                 transition={{
                   duration: 5,
@@ -486,7 +542,7 @@ function ModernLovePage() {
                 }}
                 className="
                   absolute
-                  left-[28%]
+                  left-[27%]
                   flex
                   h-24
                   w-24
@@ -495,10 +551,9 @@ function ModernLovePage() {
                   rounded-full
                   border
                   border-[#8B6414]/60
-                  bg-[#F8F5ED]/85
+                  bg-[#F8F5ED]/90
                 "
               >
-
                 <span
                   className="
                     font-display
@@ -508,15 +563,13 @@ function ModernLovePage() {
                 >
                   SELF
                 </span>
-
               </motion.div>
 
-
-              {/* RIGHT */}
+              {/* OTHER */}
 
               <motion.div
                 animate={{
-                  x: [30, 45, 30],
+                  x: [35, 48, 35],
                 }}
                 transition={{
                   duration: 5,
@@ -525,7 +578,7 @@ function ModernLovePage() {
                 }}
                 className="
                   absolute
-                  right-[28%]
+                  right-[27%]
                   flex
                   h-24
                   w-24
@@ -534,10 +587,9 @@ function ModernLovePage() {
                   rounded-full
                   border
                   border-[#8B6414]/60
-                  bg-[#F8F5ED]/85
+                  bg-[#F8F5ED]/90
                 "
               >
-
                 <span
                   className="
                     font-display
@@ -547,15 +599,28 @@ function ModernLovePage() {
                 >
                   OTHER
                 </span>
-
               </motion.div>
+
+              {/* FREEDOM */}
+
+              <p
+                className="
+                  absolute
+                  bottom-8
+                  font-body
+                  text-[9px]
+                  tracking-[0.25em]
+                  text-[#8B6414]
+                "
+              >
+                FREEDOM WITHIN CONNECTION
+              </p>
 
             </motion.div>
 
           </div>
 
         </section>
-
 
         {/* ================================================= */}
         {/* TRANSITION */}
@@ -605,11 +670,12 @@ function ModernLovePage() {
             <br />
             It is also about discovering
             <br />
-            who we become with them.
+            how to meet another person
+            <br />
+            without losing ourselves.
           </p>
 
         </motion.section>
-
 
         {/* ================================================= */}
         {/* FIVE CONCEPTS */}
@@ -653,12 +719,11 @@ function ModernLovePage() {
                 text-[#263750]
               "
             >
-              Each card explores a different question about what
-              it means to love another person in the modern world.
+              Five questions about what happens when love meets
+              freedom, individuality, vulnerability and choice.
             </p>
 
           </div>
-
 
           {/* CARDS */}
 
@@ -705,6 +770,8 @@ function ModernLovePage() {
                   p-6
                   text-left
                   backdrop-blur-sm
+                  transition-colors
+                  hover:border-[#8B6414]/50
                 "
               >
 
@@ -767,7 +834,7 @@ function ModernLovePage() {
                     text-[#07152B]
                   "
                 >
-                  READ THE STORY →
+                  READ THE REFLECTION →
                 </div>
 
               </motion.button>
@@ -778,8 +845,94 @@ function ModernLovePage() {
 
         </section>
 
-      </div>
+        {/* ================================================= */}
+        {/* FINAL REFLECTION */}
+        {/* ================================================= */}
 
+        <motion.section
+          initial={{
+            opacity: 0,
+            y: 25,
+          }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+          }}
+          viewport={{
+            once: true,
+          }}
+          className="
+            mx-auto
+            max-w-3xl
+            pb-24
+            text-center
+          "
+        >
+
+          <div
+            className="
+              mx-auto
+              mb-8
+              h-px
+              w-16
+              bg-[#8B6414]
+            "
+          />
+
+          <p
+            className="
+              font-body
+              text-[10px]
+              tracking-[0.3em]
+              text-[#8B6414]
+            "
+          >
+            THE QUESTION REMAINS
+          </p>
+
+          <h2
+            className="
+              mt-5
+              font-display
+              text-3xl
+              leading-tight
+              text-[#07152B]
+              md:text-4xl
+            "
+          >
+            Is love something
+            <br />
+            we find 
+            <br />
+            or something we learn to live?
+          </h2>
+
+          <p
+            className="
+              mt-7
+              font-display
+              text-lg
+              italic
+              leading-relaxed
+              text-[#263750]
+            "
+          >
+            Perhaps love becomes meaningful
+            <br />
+            not when another person completes us,
+            <br />
+            but when two people learn
+            <br />
+            to care without possessing,
+            <br />
+            to remain close without disappearing,
+            <br />
+            and to choose one another freely.
+          </p>
+
+        </motion.section>
+
+      </div>
 
       {/* ================================================= */}
       {/* STORY MODAL */}
@@ -868,7 +1021,6 @@ function ModernLovePage() {
                 ×
               </button>
 
-
               {/* LABEL */}
 
               <p
@@ -879,9 +1031,9 @@ function ModernLovePage() {
                   text-[#8B6414]
                 "
               >
-                MODERN LOVE · {selectedConcept.title.toUpperCase()}
+                MODERN LOVE ·{" "}
+                {selectedConcept.title.toUpperCase()}
               </p>
-
 
               {/* TITLE */}
 
@@ -890,13 +1042,13 @@ function ModernLovePage() {
                   mt-4
                   font-display
                   text-4xl
+                  leading-tight
                   text-[#07152B]
                   md:text-5xl
                 "
               >
                 {selectedConcept.storyTitle}
               </h2>
-
 
               <p
                 className="
@@ -909,7 +1061,6 @@ function ModernLovePage() {
               >
                 {selectedConcept.subtitle}
               </p>
-
 
               {/* STORY */}
 
@@ -928,15 +1079,53 @@ function ModernLovePage() {
 
               </div>
 
+              {/* REFLECTION */}
+
+              <div
+                className="
+                  mt-9
+                  border-l-2
+                  border-[#8B6414]
+                  bg-[#8B6414]/5
+                  p-5
+                "
+              >
+
+                <p
+                  className="
+                    font-body
+                    text-[9px]
+                    font-semibold
+                    tracking-[0.25em]
+                    text-[#8B6414]
+                  "
+                >
+                  A DEEPER QUESTION
+                </p>
+
+                <p
+                  className="
+                    mt-3
+                    font-display
+                    text-lg
+                    italic
+                    leading-relaxed
+                    text-[#07152B]
+                  "
+                >
+                  {selectedConcept.reflection}
+                </p>
+
+              </div>
 
               {/* TEACHING */}
 
               <div
                 className="
-                  mt-8
-                  border-l-2
-                  border-[#8B6414]
-                  pl-5
+                  mt-9
+                  border-t
+                  border-[#07152B]/10
+                  pt-7
                 "
               >
 
@@ -966,7 +1155,6 @@ function ModernLovePage() {
                 </p>
 
               </div>
-
 
               {/* CLOSE BUTTON */}
 

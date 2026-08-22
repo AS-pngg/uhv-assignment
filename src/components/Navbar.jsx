@@ -141,24 +141,7 @@ function Navbar() {
           >
             PHILOSOPHY
           </Link>
-
-
-          {/* ABOUT */}
-
-          <Link
-            to="/#about"
-            className="
-              font-body
-              text-xs
-              font-medium
-              tracking-[0.15em]
-              text-[#07152B]
-              transition-colors
-              hover:text-[#8B6414]
-            "
-          >
-            ABOUT
-          </Link>
+          
 
         </div>
 

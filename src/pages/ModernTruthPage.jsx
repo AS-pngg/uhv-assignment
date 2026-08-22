@@ -4,58 +4,58 @@ import { motion, AnimatePresence } from "framer-motion";
 const concepts = [
   {
     title: "Reason",
-    subtitle: "Can we know what is true?",
+    subtitle: "What makes a belief knowledge?",
     description:
-      "Modern philosophy places reason at the centre of the search for knowledge, asking what can be demonstrated, questioned and justified.",
+      "Reason asks whether our beliefs can be supported by something more than habit, authority or intuition. It turns the search for truth into an examination of what we can actually justify.",
     storyTitle: "The Question Before the Answer",
     story:
-      "A person is given a statement that everyone around them accepts as true. Instead of immediately agreeing, they ask a simple question: “How do we know?” They examine the evidence, question their assumptions and discover that some of what seemed certain was built on habit rather than proof.",
+      "A student is told that a certain claim is true because everyone in the room believes it. Instead of accepting the claim, the student asks a quieter question: “What is the reason for believing it?” The room suddenly becomes less certain. Some answers appeal to tradition, others to experience, and some to nothing more than repetition. The student discovers that agreement and knowledge are not the same thing.",
     teaching:
-      "The search for truth begins not with certainty, but with the courage to question what we think we already know.",
+      "Truth does not become stronger because more people believe it. The search for knowledge begins when we become willing to examine the reasons behind our beliefs.",
   },
   {
     title: "Perception",
-    subtitle: "Is reality what we experience?",
+    subtitle: "Do we see reality, or our experience of it?",
     description:
-      "What we see and experience feels immediate, yet modern thought asks whether perception gives us reality itself or only an interpretation of it.",
+      "Our senses give us immediate access to the world, yet perception is never completely neutral. What we notice and how we interpret it are shaped by memory, expectation and context.",
     storyTitle: "The Same World, Two Eyes",
     story:
-      "Two people stand before the same painting. One sees loneliness. The other sees freedom. The painting has not changed, yet their experiences are completely different. Their perceptions are shaped by memory, emotion and everything they have previously learned.",
+      "Two people stand before the same painting. One sees loneliness. The other sees freedom. The colours, shapes and figures are identical, yet something different appears to each observer. Neither person is necessarily inventing what they experience. Their histories have simply taught them to notice different things.",
     teaching:
-      "Experience matters, but perception is never completely separate from the person experiencing it.",
+      "Perception gives us a way into reality, but it does not guarantee that we have understood reality completely.",
   },
   {
     title: "Existence",
-    subtitle: "What does it mean to be?",
+    subtitle: "What does it mean to live authentically?",
     description:
-      "Modern existential philosophy shifts the question of truth toward existence itself: who are we, why are we here, and what makes a life meaningful?",
+      "Existential philosophy moves the question of truth from abstract ideas toward human life. It asks what it means to choose, to take responsibility and to create meaning in a world that does not always provide clear answers.",
     storyTitle: "The Empty Road",
     story:
-      "A person reaches a crossroads and discovers that there is no sign telling them which direction is correct. For the first time, there is no predetermined answer. They must decide where to go and accept responsibility for the choice.",
+      "A person arrives at a crossroads. There is no sign, no guide and no voice telling them which road is correct. They wait for certainty, but none arrives. Eventually they understand that choosing is unavoidable. They select a direction, knowing that the responsibility for the decision cannot be handed to someone else.",
     teaching:
-      "Sometimes truth is not a destination waiting to be discovered. It is something we confront through the choices we make.",
+      "Some truths are not discovered by standing outside life and observing it. They emerge through the choices we make and the responsibility we accept for them.",
   },
   {
     title: "Perspective",
-    subtitle: "Can truth have more than one angle?",
+    subtitle: "Can one viewpoint contain the whole?",
     description:
-      "Modern thinkers challenged the idea that every question can be understood from one universal viewpoint, drawing attention to history, culture and individual perspective.",
+      "Modern thought increasingly questioned the idea of a completely neutral observer. History, culture, language and personal experience influence what becomes visible to us.",
     storyTitle: "The Window",
     story:
-      "Three people look through different windows at the same city. One sees its beauty, another notices its inequality, and the third sees the possibilities of its future. None of them sees the entire city.",
+      "Three people look at the same city through three different windows. One notices its beauty. Another notices the people struggling to survive within it. The third sees new buildings rising and imagines what the city might become. They begin arguing about which description is correct until they realise that each window has revealed something the others could not see.",
     teaching:
-      "A perspective can reveal something genuinely true without necessarily revealing everything that is true.",
+      "A perspective can reveal something genuinely true without becoming the whole truth. Understanding grows when we learn to see beyond the limits of our own window.",
   },
   {
     title: "Uncertainty",
-    subtitle: "Can doubt be valuable?",
+    subtitle: "Can not knowing be a form of wisdom?",
     description:
-      "Modern philosophy does not always treat uncertainty as failure. Doubt can expose weak assumptions and create space for deeper understanding.",
+      "Doubt is often treated as weakness, yet uncertainty can protect us from false certainty. It creates the space to investigate, revise our beliefs and remain open to evidence.",
     storyTitle: "The Unfinished Answer",
     story:
-      "A student is asked a difficult question. Instead of inventing an answer, they admit that they do not know. That uncertainty leads them to investigate, compare ideas and eventually understand the problem more deeply than someone who had simply repeated the first answer they heard.",
+      "A student is asked a difficult question during a discussion. Everyone expects an immediate answer. The student pauses and says, “I don't know yet.” Instead of ending the conversation, those three words open it. The student begins asking better questions, compares different explanations and discovers that the original question was more complicated than it first appeared.",
     teaching:
-      "Admitting that we do not know can be the beginning of genuine knowledge.",
+      "Knowing that we do not know is not the opposite of knowledge. Sometimes it is the condition that makes genuine knowledge possible.",
   },
 ];
 
@@ -150,7 +150,7 @@ function ModernTruthPage() {
               text-[#8B6414]
             "
           >
-            Reason · Perception · Existence · Perspective
+            Reason · Perception · Existence · Perspective · Doubt
           </p>
 
           <p
@@ -164,16 +164,18 @@ function ModernTruthPage() {
               text-[#263750]
             "
           >
-            Modern philosophy does not simply ask what truth is.
-            It asks how we know something is true, whether our
-            perception can be trusted, and whether truth exists
-            independently of the person searching for it.
+            Modern philosophy inherited an ancient question —
+            <i> what is true? </i>
+            But it added another:
+            <i> how can we know?</i>
+            The search for truth therefore turns toward reason,
+            perception, consciousness, existence and the limits
+            of what any one person can claim to know.
           </p>
         </motion.header>
 
-
         {/* ================================================= */}
-        {/* OPENING STORY */}
+        {/* OPENING SECTION */}
         {/* ================================================= */}
 
         <section className="mt-20">
@@ -196,7 +198,6 @@ function ModernTruthPage() {
               }}
               className="relative"
             >
-
               <div className="overflow-hidden">
 
                 <img
@@ -225,7 +226,6 @@ function ModernTruthPage() {
 
             </motion.div>
 
-
             {/* TEXT */}
 
             <motion.div
@@ -251,7 +251,7 @@ function ModernTruthPage() {
                   text-[#8B6414]
                 "
               >
-                THE MODERN QUESTION
+                WHEN CERTAINTY IS NOT ENOUGH
               </p>
 
               <h2
@@ -266,9 +266,9 @@ function ModernTruthPage() {
               >
                 What if
                 <br />
-                everything we know
+                the first step toward truth
                 <br />
-                must first be questioned?
+                is admitting we might be wrong?
               </h2>
 
               <p
@@ -280,10 +280,11 @@ function ModernTruthPage() {
                   text-[#263750]
                 "
               >
-                The modern search for truth begins with suspicion.
-                Philosophers began asking whether knowledge could
-                rest on something more reliable than tradition,
-                authority or unquestioned belief.
+                For much of intellectual history, people inherited
+                answers about reality from tradition, religion,
+                authority and custom. Modern philosophy increasingly
+                turned the question back upon the individual:
+                <i> What gives us the right to believe?</i>
               </p>
 
               <p
@@ -295,10 +296,25 @@ function ModernTruthPage() {
                   text-[#263750]
                 "
               >
-                What can we actually know? Can our senses be
-                trusted? Does reality exist independently of our
-                minds? And can two people experience the same
-                reality differently?
+                The question sounds simple, but it unsettles almost
+                everything. Our senses can mislead us. Our memories
+                change. Other people disagree with us. Even our
+                strongest beliefs may rest on assumptions we have
+                never examined.
+              </p>
+
+              <p
+                className="
+                  mt-5
+                  font-body
+                  text-sm
+                  leading-7
+                  text-[#263750]
+                "
+              >
+                The search for truth therefore becomes more than
+                finding the right answer. It becomes an examination
+                of the person who is searching.
               </p>
 
               <div
@@ -309,7 +325,6 @@ function ModernTruthPage() {
                   pl-5
                 "
               >
-
                 <p
                   className="
                     font-display
@@ -319,13 +334,12 @@ function ModernTruthPage() {
                     text-[#07152B]
                   "
                 >
-                  Truth begins
+                  Doubt does not destroy truth.
                   <br />
-                  where unquestioned certainty
+                  It tests whether what we call truth
                   <br />
-                  begins to crack.
+                  can survive questioning.
                 </p>
-
               </div>
 
             </motion.div>
@@ -334,9 +348,8 @@ function ModernTruthPage() {
 
         </section>
 
-
         {/* ================================================= */}
-        {/* KNOWLEDGE VISUAL */}
+        {/* KNOWLEDGE */}
         {/* ================================================= */}
 
         <section className="mt-24">
@@ -370,7 +383,7 @@ function ModernTruthPage() {
                   text-[#8B6414]
                 "
               >
-                KNOWLEDGE & CERTAINTY
+                KNOWLEDGE · BELIEF · JUSTIFICATION
               </p>
 
               <h2
@@ -383,9 +396,11 @@ function ModernTruthPage() {
                   md:text-4xl
                 "
               >
-                How do we know
+                Believing something
                 <br />
-                what we know?
+                is not the same
+                <br />
+                as knowing it.
               </h2>
 
               <p
@@ -398,9 +413,10 @@ function ModernTruthPage() {
                   text-[#263750]
                 "
               >
-                A belief can feel true without necessarily being
-                true. Modern epistemology therefore asks what
-                makes a belief justified.
+                We believe thousands of things every day. Some are
+                based on evidence. Some come from experience. Some
+                are inherited from people we trust. Others simply
+                feel right.
               </p>
 
               <p
@@ -413,13 +429,28 @@ function ModernTruthPage() {
                   text-[#263750]
                 "
               >
-                Evidence, reason, experience and critical
-                examination become tools through which we
-                distinguish knowledge from assumption.
+                Epistemology asks what separates knowledge from
+                belief. Is a belief true because it is useful?
+                Because it can be logically justified? Because
+                evidence supports it? And what happens when the
+                evidence changes?
+              </p>
+
+              <p
+                className="
+                  mt-5
+                  max-w-md
+                  font-body
+                  text-sm
+                  leading-7
+                  text-[#263750]
+                "
+              >
+                The deeper lesson is uncomfortable: certainty is
+                a feeling, while knowledge demands reasons.
               </p>
 
             </motion.div>
-
 
             {/* VISUAL */}
 
@@ -513,19 +544,32 @@ function ModernTruthPage() {
                   shadow-sm
                 "
               >
+                <p className="text-center">
+                  <span
+                    className="
+                      block
+                      font-display
+                      text-lg
+                      text-[#07152B]
+                    "
+                  >
+                    TRUTH
+                  </span>
 
-                <span
-                  className="
-                    font-display
-                    text-lg
-                    text-[#07152B]
-                  "
-                >
-                  TRUTH
-                </span>
-
+                  <span
+                    className="
+                      mt-1
+                      block
+                      font-body
+                      text-[7px]
+                      tracking-[0.2em]
+                      text-[#8B6414]
+                    "
+                  >
+                    SEARCHED · TESTED · REVISED
+                  </span>
+                </p>
               </div>
-
 
               {/* REASON */}
 
@@ -551,7 +595,6 @@ function ModernTruthPage() {
                 REASON
               </motion.div>
 
-
               {/* EXPERIENCE */}
 
               <motion.div
@@ -575,7 +618,6 @@ function ModernTruthPage() {
               >
                 EXPERIENCE
               </motion.div>
-
 
               {/* EVIDENCE */}
 
@@ -605,7 +647,6 @@ function ModernTruthPage() {
           </div>
 
         </section>
-
 
         {/* ================================================= */}
         {/* TRANSITION */}
@@ -649,17 +690,21 @@ function ModernTruthPage() {
               md:text-2xl
             "
           >
-            The modern search for truth
+            But the deeper we look,
             <br />
-            moves inward —
+            the stranger the question becomes.
             <br />
-            from the world we observe
             <br />
-            to the mind that observes it.
+            We are not only asking
+            <br />
+            whether the world is true.
+            <br />
+            We are asking how the world
+            <br />
+            appears to us at all.
           </p>
 
         </motion.section>
-
 
         {/* ================================================= */}
         {/* FIVE QUESTIONS */}
@@ -677,7 +722,7 @@ function ModernTruthPage() {
                 text-[#8B6414]
               "
             >
-              FIVE QUESTIONS
+              FIVE WAYS OF QUESTIONING TRUTH
             </p>
 
             <h2
@@ -689,7 +734,9 @@ function ModernTruthPage() {
                 md:text-4xl
               "
             >
-              The philosophy of modern truth
+              Five questions.
+              <br />
+              No easy answers.
             </h2>
 
             <p
@@ -703,12 +750,12 @@ function ModernTruthPage() {
                 text-[#263750]
               "
             >
-              Five questions that challenge the way we understand
-              knowledge, reality and ourselves.
+              Modern philosophy does not give us one final
+              definition of truth. Instead, it gives us different
+              ways of interrogating what we think we know.
             </p>
 
           </div>
-
 
           {/* CARDS */}
 
@@ -755,6 +802,9 @@ function ModernTruthPage() {
                   p-6
                   text-left
                   backdrop-blur-sm
+                  transition
+                  duration-300
+                  hover:border-[#8B6414]/50
                 "
               >
 
@@ -817,7 +867,7 @@ function ModernTruthPage() {
                     text-[#07152B]
                   "
                 >
-                  EXPLORE THE IDEA →
+                  ENTER THE QUESTION →
                 </div>
 
               </motion.button>
@@ -828,8 +878,107 @@ function ModernTruthPage() {
 
         </section>
 
-      </div>
+        {/* ================================================= */}
+        {/* FINAL REFLECTION */}
+        {/* ================================================= */}
 
+        <motion.section
+          initial={{
+            opacity: 0,
+            y: 25,
+          }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+          }}
+          viewport={{
+            once: true,
+          }}
+          className="
+            mx-auto
+            max-w-3xl
+            pb-20
+            text-center
+          "
+        >
+
+          <div
+            className="
+              mx-auto
+              mb-8
+              h-px
+              w-16
+              bg-[#8B6414]
+            "
+          />
+
+          <p
+            className="
+              font-body
+              text-[10px]
+              tracking-[0.3em]
+              text-[#8B6414]
+            "
+          >
+            THE MODERN PARADOX
+          </p>
+
+          <h2
+            className="
+              mt-5
+              font-display
+              text-3xl
+              leading-tight
+              text-[#07152B]
+              md:text-4xl
+            "
+          >
+            The more carefully
+            <br />
+            we question truth,
+            <br />
+            the less certain we become.
+          </h2>
+
+          <p
+            className="
+              mt-7
+              font-display
+              text-lg
+              italic
+              leading-relaxed
+              text-[#263750]
+            "
+          >
+            And perhaps that is not
+            <br />
+            a failure of knowledge.
+            <br />
+            Perhaps it is the beginning
+            <br />
+            of intellectual humility.
+          </p>
+
+          <p
+            className="
+              mx-auto
+              mt-6
+              max-w-xl
+              font-body
+              text-sm
+              leading-7
+              text-[#263750]
+            "
+          >
+            To search for truth is to remain willing to question,
+            listen, revise and look again. The goal is not to become
+            incapable of doubt, but to become more careful about
+            what we claim to know.
+          </p>
+
+        </motion.section>
+
+      </div>
 
       {/* ================================================= */}
       {/* STORY / IDEA MODAL */}
@@ -918,7 +1067,6 @@ function ModernTruthPage() {
                 ×
               </button>
 
-
               {/* LABEL */}
 
               <p
@@ -929,9 +1077,9 @@ function ModernTruthPage() {
                   text-[#8B6414]
                 "
               >
-                MODERN TRUTH · {selectedConcept.title.toUpperCase()}
+                THE SEARCH FOR TRUTH ·{" "}
+                {selectedConcept.title.toUpperCase()}
               </p>
-
 
               {/* TITLE */}
 
@@ -947,7 +1095,6 @@ function ModernTruthPage() {
                 {selectedConcept.storyTitle}
               </h2>
 
-
               <p
                 className="
                   mt-2
@@ -959,7 +1106,6 @@ function ModernTruthPage() {
               >
                 {selectedConcept.subtitle}
               </p>
-
 
               {/* STORY */}
 
@@ -977,7 +1123,6 @@ function ModernTruthPage() {
                 </p>
 
               </div>
-
 
               {/* TEACHING */}
 
@@ -1016,7 +1161,6 @@ function ModernTruthPage() {
                 </p>
 
               </div>
-
 
               {/* CLOSE */}
 

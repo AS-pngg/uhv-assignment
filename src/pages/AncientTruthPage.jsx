@@ -5,54 +5,61 @@ const traditions = [
   {
     number: "01",
     title: "Vedic & Upanishadic",
-    subtitle: "The Unifying Reality",
+    subtitle: "Truth beneath appearances",
     symbol: "ॐ",
     color: "The One beneath the many",
     description:
-      "Truth is understood as an underlying reality that remains present beneath the changing forms of the world.",
+      "Vedic thought begins with an intuition of order: existence is not random, but held within a deeper pattern. The Upanishads turn this insight inward, asking what remains true beneath the changing world and the changing self.",
     philosophy:
-      "The Rigveda expresses this openness through the famous idea that reality is one, even though the wise describe it in many ways.",
+      "Ṛta names the cosmic order through which existence moves, while Satya refers to truthfulness and alignment with what is real. In the Upanishadic vision, inquiry gradually moves from the visible to the underlying, from what changes to that which does not. The famous expression 'Ekam Sat Viprā Bahudhā Vadanti' captures an openness to the possibility that one reality may be approached through many descriptions.",
     quote: "Ekam Sat Viprā Bahudhā Vadanti",
-    quoteMeaning: "Truth is One, though the wise speak of it in various ways.",
+    quoteMeaning:
+      "Truth is One, though the wise speak of it in many ways.",
   },
+
   {
     number: "02",
     title: "Buddhist",
-    subtitle: "Two Tiers of Truth",
+    subtitle: "Truth through seeing clearly",
     symbol: "☸",
     color: "From appearance to insight",
     description:
-      "Buddhist thought distinguishes between the everyday reality we use to navigate life and a deeper understanding of reality gained through insight.",
+      "Buddhist philosophy begins with a simple challenge: are things really as permanent and independent as they appear? Instead of searching for an eternal substance, it asks us to observe experience carefully and directly.",
     philosophy:
-      "Conventional truth concerns names, concepts and ordinary experience. Ultimate truth points toward impermanence, interdependence and the absence of a permanent independent self.",
+      "Buddhist thought distinguishes between conventional truth, the world of names, concepts and practical distinctions, and ultimate truth, the deeper insight that arises when phenomena are seen as impermanent, conditioned and interdependent. Truth is therefore not merely a proposition to believe. It is something to be seen through disciplined attention and insight.",
     quote: "Saṃvṛti-satya · Paramārtha-satya",
-    quoteMeaning: "Conventional truth · Ultimate truth",
+    quoteMeaning:
+      "Conventional truth · Ultimate truth",
   },
+
   {
     number: "03",
     title: "Jain",
-    subtitle: "The Infinity of Viewpoints",
+    subtitle: "Reality has many sides",
     symbol: "◈",
-    color: "Reality has many sides",
+    color: "No single view contains the whole",
     description:
-      "Jain philosophy emphasizes that reality is enormously complex and that no ordinary observer can grasp all of it from a single perspective.",
+      "Jain philosophy approaches truth with intellectual humility. Reality is complex, while human viewpoints are necessarily limited. What appears contradictory from one angle may become understandable from another.",
     philosophy:
-      "Anekāntavāda teaches many-sidedness, while Syādvāda encourages careful qualification of truth claims. A statement may be true from one standpoint without exhausting reality.",
+      "Anekāntavāda teaches that reality cannot be completely captured by a single standpoint. Syādvāda develops this insight into a disciplined way of making truth claims: a statement may be true in a particular respect, under particular conditions, without being the complete account of reality. The goal is not to make truth relative, but to make our understanding of truth more careful.",
     quote: "Anekāntavāda",
-    quoteMeaning: "The doctrine of many-sidedness",
+    quoteMeaning:
+      "The doctrine of many-sidedness",
   },
+
   {
     number: "04",
     title: "Chārvāka",
-    subtitle: "The Sensory Boundary",
+    subtitle: "The courage to question",
     symbol: "◉",
-    color: "Trust what can be experienced",
+    color: "Begin with what can be known",
     description:
-      "The materialist Chārvāka tradition challenged supernatural explanations and rejected the authority of scripture as an independent source of knowledge.",
+      "The Chārvāka tradition represents one of the most striking materialist voices in Indian philosophy. It questioned inherited authority and refused to accept claims simply because they were sacred or traditional.",
     philosophy:
-      "Direct perception, Pratyakṣa, occupies the central position. Knowledge should begin with what can actually be experienced rather than what is merely asserted.",
+      "Chārvāka places Pratyakṣa, direct perception, at the centre of knowledge. Its importance lies not only in what it believed, but in the questions it forced other traditions to answer: What counts as evidence? Can something be known merely because a text declares it? Where should belief end and inquiry begin? In this sense, skepticism becomes another path toward intellectual honesty.",
     quote: "Pratyakṣa",
-    quoteMeaning: "Direct perception",
+    quoteMeaning:
+      "Direct perception",
   },
 ];
 
@@ -193,21 +200,24 @@ function AncientTruthPage() {
             Ṛta · Satya · Darśana
           </p>
 
-          <p
-            className="
-              mx-auto
-              mt-7
-              max-w-2xl
-              font-body
-              text-sm
-              leading-7
-              text-[#263750]
-            "
-          >
-            In Indian thought, truth was not merely something
-            to be spoken. It was something to be understood,
-            approached, lived and embodied.
-          </p>
+         <p
+  className="
+    mx-auto
+    mt-7
+    max-w-2xl
+    font-body
+    text-sm
+    leading-7
+    text-[#263750]
+  "
+>
+  Indian philosophy did not treat truth as a single answer
+  waiting to be memorised. It became a question of how
+  reality is known, how illusion is recognised, how
+  knowledge should shape action, and how a human being
+  might live without confusing a limited view with the
+  whole.
+</p>
         </motion.header>
 
 
@@ -231,7 +241,7 @@ function AncientTruthPage() {
               <div className="overflow-hidden">
 
                 <img
-                  src="/images/truth-banner.jpg"
+                  src="/images/1.jpg"
                   alt="Ancient Indian wisdom"
                   className="
                     h-[340px]
