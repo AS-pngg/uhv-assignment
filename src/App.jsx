@@ -9,6 +9,7 @@ import AncientLovePage from "./pages/AncientLovePage";
 import AncientTruthPage from "./pages/AncientTruthPage";
 import ModernTruthPage from "./pages/ModernTruthPage";
 import ModernLovePage from "./pages/ModernLovePage";
+import SummaryPage from "./pages/SummaryPage";
 
 function Home() {
   const navigate = useNavigate();
@@ -533,6 +534,8 @@ function App() {
           element={<ModernLovePage />}
         />
 
+        <Route path="/summary" element={<SummaryPage />} />
+        
       </Routes>
 
     </BrowserRouter>

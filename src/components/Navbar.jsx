@@ -142,7 +142,23 @@ function Navbar() {
             PHILOSOPHY
           </Link>
           
-
+<Link
+            to="/summary"
+            className={`
+              font-body
+              text-xs
+              font-medium
+              tracking-[0.15em]
+              transition-colors
+              ${
+                isActive("/")
+                  ? "text-[#8B6414]"
+                  : "text-[#07152B] hover:text-[#8B6414]"
+              }
+            `}
+          >
+            SUMMARY
+          </Link>
         </div>
 
 
